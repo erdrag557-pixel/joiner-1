@@ -1,0 +1,692 @@
+getgenv().script_key = "script_key = "103acda48a024283e33fe58b890805e9" 
+--[[
+
+  /$$$$$$  /$$       /$$$$$$  /$$$$$$  /$$$$$$$$ /$$$$$$$ 
+ /$$__  $$| $$      |_  $$_/ /$$__  $$| $$_____/| $$__  $$
+| $$  \__/| $$        | $$  | $$  \__/| $$      | $$  \ $$
+|  $$$$$$ | $$        | $$  | $$      | $$$$$   | $$  | $$
+ \____  $$| $$        | $$  | $$      | $$__/   | $$  | $$
+ /$$  \ $$| $$        | $$  | $$    $$| $$      | $$  | $$
+|  $$$$$$/| $$$$$$$$ /$$$$$$|  $$$$$$/| $$$$$$$$| $$$$$$$/
+ \______/ |________/|______/ \______/ |________/|_______/
+
+              [ LEAKED BY SLICED ]
+            [ discord.gg/pubmethod ]
+
+]]
+
+warn("[KaWaifu] Script Start")
+str10 = "\109\130\184\151\28\225\75\213\76\64\88\116\24\241\148\21\6\182\92\205\22\163\244\49\200\207\230\200\104\55\209\90"
+
+do
+	local function slicedfn47(arg, arg2, arg3, arg4, arg5)
+		local tbl28 = {}
+		local tbl29 = {}
+		local n = arg
+		local slicedn33 = arg2
+		local v = arg3
+		local sliced91 = arg4  -- LEAKED BY SLICED | discord.gg/pubmethod
+		local sliced92 = arg5
+		local slicedn34 = 16
+		local tbl30 = nil
+		local char2 = nil
+		local byte = nil
+		local slicedn35 = nil
+		local slicedn36 = nil
+		local slicedn37 = nil
+		local slicedn38 = nil
+		local slicedn39 = nil  -- LEAKED BY SLICED | discord.gg/pubmethod
+		local slicedn40 = nil
+		local slicedn41 = nil
+		local str11 = nil
+
+		while true do
+			if slicedn34 <= 31 then
+				if slicedn34 <= 15 then
+					if slicedn34 <= 7 then
+						if slicedn34 <= 3 then
+							if slicedn34 <= 1 then
+								if slicedn34 <= 0 then  -- LEAKED BY SLICED | discord.gg/pubmethod
+									local tbl31 = {}
+
+									if slicedn33 == 1 then
+										slicedn34 = 42
+										slicedn33 = tbl31
+									else
+										slicedn34 = 57
+										slicedn35 = tbl31
+									end
+								else
+									local sliced93 = tbl30[1]  -- LEAKED BY SLICED | discord.gg/pubmethod
+									local sliced94 = tbl30[4]
+									local slicedn42 = tbl30[2] + sliced93
+									local flag21 = sliced93 <= 0
+									local flag22 = flag21 and slicedn42 >= sliced94 or not flag21 and slicedn42 <= sliced94
+									tbl30[2] = slicedn42
+
+									if flag22 then
+										slicedn34 = 8
+									else
+										slicedn34 = 5
+									end  -- LEAKED BY SLICED | discord.gg/pubmethod
+								end
+							elseif slicedn34 <= 2 then
+								tbl30 = tbl30[1]
+								slicedn34 = 26
+							else
+								slicedn34 = 25
+								slicedn33 = 3661753104396200
+								slicedn36 = 927496312415783
+								slicedn37 = 4503599627370496
+								slicedn38 = 67108864  -- LEAKED BY SLICED | discord.gg/pubmethod
+								slicedn39 = 17592186044416
+								slicedn40 = 2679385
+								slicedn41 = 22847685
+								tbl30 = { 0, nil, 1, tbl30, 4 }
+							end
+						elseif slicedn34 <= 5 then
+							if slicedn34 <= 4 then
+								byte(str11, 1, 64)
+								slicedn34 = slicedn41 == slicedn40 and 31 or 24
+							else  -- LEAKED BY SLICED | discord.gg/pubmethod
+								tbl30 = tbl30[5]
+								slicedn34 = 4
+							end
+						elseif slicedn34 <= 6 then
+							local slicedn42 = slicedn33 % slicedn38
+							slicedn33 = ((((slicedn33 - slicedn42) / slicedn38 * slicedn40 + slicedn42 * slicedn41) % slicedn38 * slicedn38 + slicedn42 * slicedn40) % slicedn37 + slicedn36) % slicedn37
+							slicedn35[n] = (slicedn33 - slicedn33 % slicedn39) / slicedn39
+							slicedn34 = 10
+						else
+							char2 ..= tbl28[slicedn39]  -- LEAKED BY SLICED | discord.gg/pubmethod
+							slicedn34 = 11
+						end
+					elseif slicedn34 <= 11 then
+						if slicedn34 <= 9 then
+							if slicedn34 <= 8 then
+								slicedn35 = (slicedn37 * slicedn35 + slicedn38) % 4294967296
+								str11 ..= slicedn39[1 + (slicedn35 - slicedn35 % 268435456) / 268435456 % 16]
+								slicedn34 = 1
+							else
+								slicedn33[slicedn35 + 1] = n[slicedn37] * 16 + n[slicedn38]  -- LEAKED BY SLICED | discord.gg/pubmethod
+								slicedn34 = 27
+							end
+						elseif slicedn34 <= 10 then
+							local sliced93 = tbl30[2]
+							local sliced94 = tbl30[3]
+							local slicedn42 = tbl30[5] + sliced93
+							local flag21 = sliced93 <= 0
+							local flag22 = not flag21
+							local flag23 = slicedn42 >= sliced94
+							local flag24 = slicedn42 <= sliced94  -- LEAKED BY SLICED | discord.gg/pubmethod
+							flag23 = flag21 and flag23
+							flag24 = flag22 and flag24
+							flag24 = flag23 or flag24
+							tbl30[5] = slicedn42
+
+							if flag24 then
+								slicedn34 = 6
+								n = slicedn42
+							else
+								slicedn34 = 2
+							end  -- LEAKED BY SLICED | discord.gg/pubmethod
+						else
+							local sliced93 = tbl30[3]
+							local sliced94 = tbl30[5]
+							local slicedn42 = tbl30[1] + sliced93
+							local flag21 = sliced93 <= 0
+							local flag22 = not flag21
+							local flag23 = slicedn42 >= sliced94
+							local flag24 = slicedn42 <= sliced94
+							flag23 = flag21 and flag23
+							flag24 = flag22 and flag24  -- LEAKED BY SLICED | discord.gg/pubmethod
+							flag24 = flag23 or flag24
+							tbl30[1] = slicedn42
+
+							if flag24 then
+								slicedn34 = 28
+								slicedn35 = slicedn42
+							else
+								slicedn34 = 35
+							end
+						end
+					elseif slicedn34 <= 13 then  -- LEAKED BY SLICED | discord.gg/pubmethod
+						if slicedn34 <= 12 then
+							n = (n + tbl29[slicedn33] + slicedn35[slicedn33 % 32 + 1]) % 256
+							local sliced93 = tbl29[slicedn33]
+							tbl29[slicedn33] = tbl29[n]
+							tbl29[n] = sliced93
+							slicedn34 = 56
+						else
+							slicedn39 += slicedn37
+							slicedn34 = 18
+						end  -- LEAKED BY SLICED | discord.gg/pubmethod
+					elseif slicedn34 <= 14 then
+						slicedn35 = (slicedn35 - slicedn38) / 2
+						slicedn36 = (slicedn36 - slicedn40) / 2
+						slicedn38 = slicedn35 % 2
+						slicedn40 = slicedn36 % 2
+
+						if slicedn38 ~= slicedn40 then
+							slicedn34 = 43
+							slicedn37 = 4
+						else
+							slicedn34 = 33  -- LEAKED BY SLICED | discord.gg/pubmethod
+						end
+					else
+						n = { [56] = 8, [48] = 0, [100] = 13, [52] = 4, [51] = 3, [66] = 11, [67] = 12 }
+						slicedn34 = 55
+						slicedn35 = 49
+						slicedn37 = 1
+					end
+
+					continue
+				end
+
+				if slicedn34 <= 23 then  -- LEAKED BY SLICED | discord.gg/pubmethod
+					if slicedn34 <= 19 then
+						if slicedn34 <= 17 then
+							if slicedn34 <= 16 then
+								char2 = string.char
+								byte = string.byte
+
+								if slicedn33 == 2 then
+									slicedn34 = 26
+									slicedn35 = n
+								else
+									slicedn34 = 0  -- LEAKED BY SLICED | discord.gg/pubmethod
+								end
+							else
+								slicedn34 = 11
+								n = 0
+								slicedn33 = 0
+								char2 = ""
+								tbl30 = { 0, nil, 1, tbl30, #v + 0 }
+							end
+						elseif slicedn34 <= 18 then
+							slicedn35 = (slicedn35 - slicedn38) / 2  -- LEAKED BY SLICED | discord.gg/pubmethod
+							slicedn36 = (slicedn36 - slicedn40) / 2
+							slicedn38 = slicedn35 % 2
+							slicedn40 = slicedn36 % 2
+
+							if slicedn38 ~= slicedn40 then
+								slicedn34 = 54
+								slicedn37 = 128
+							else
+								slicedn34 = 7
+							end
+						else  -- LEAKED BY SLICED | discord.gg/pubmethod
+							sliced91[sliced92] = char2
+							slicedn34 = 34
+						end
+					elseif slicedn34 <= 21 then
+						if slicedn34 <= 20 then
+							tbl30 = tbl30[4]
+							slicedn34 = 17
+						else
+							slicedn34 = 1
+							str11 = ""  -- LEAKED BY SLICED | discord.gg/pubmethod
+							tbl30 = { 1, 0, nil, 64, tbl30 }
+						end
+					elseif slicedn34 <= 22 then
+						slicedn35 = (slicedn35 - slicedn38) / 2
+						slicedn36 = (slicedn36 - slicedn40) / 2
+						slicedn38 = slicedn35 % 2
+						slicedn40 = slicedn36 % 2
+
+						if slicedn38 ~= slicedn40 then
+							slicedn34 = 32
+							slicedn37 = 32  -- LEAKED BY SLICED | discord.gg/pubmethod
+						else
+							slicedn34 = 58
+						end
+					else
+						str11 += 65536
+						slicedn34 = 51
+					end
+
+					continue
+				end
+
+				if slicedn34 <= 27 then  -- LEAKED BY SLICED | discord.gg/pubmethod
+					if slicedn34 <= 25 then
+						if slicedn34 <= 24 then
+							local sliced93 = tbl30[1]
+							local sliced94 = tbl30[3]
+							local slicedn42 = tbl30[5] + sliced93
+							local flag21 = sliced93 <= 0
+							local flag22 = flag21 and slicedn42 >= sliced94 or not flag21 and slicedn42 <= sliced94
+							tbl30[5] = slicedn42
+
+							if flag22 then
+								slicedn34 = 21  -- LEAKED BY SLICED | discord.gg/pubmethod
+								slicedn41 = slicedn42
+							else
+								slicedn34 = 62
+							end
+						else
+							local sliced93 = tbl30[3]
+							local sliced94 = tbl30[5]
+							local slicedn42 = tbl30[1] + sliced93
+							local flag21 = sliced93 <= 0
+							local flag22 = not flag21  -- LEAKED BY SLICED | discord.gg/pubmethod
+							local flag23 = slicedn42 >= sliced94
+							local flag24 = slicedn42 <= sliced94
+							flag23 = flag21 and flag23
+							flag23 = flag23 or flag22 and flag24
+							tbl30[1] = slicedn42
+
+							if flag23 then
+								slicedn34 = 50
+								str11 = slicedn42
+							else
+								slicedn34 = 60  -- LEAKED BY SLICED | discord.gg/pubmethod
+							end
+						end
+					elseif slicedn34 <= 26 then
+						n = slicedn35[3]
+						slicedn33 = 4 * (slicedn35[1] % 64) + 1
+						slicedn36 = 2 * (slicedn35[2] % 128) - 1
+						slicedn34 = 52
+						tbl30 = { 1, -1, nil, 255, tbl30 }
+					else
+						local sliced93 = tbl30[4]  -- LEAKED BY SLICED | discord.gg/pubmethod
+						local sliced94 = tbl30[3]
+						local slicedn42 = tbl30[2] + sliced93
+						local flag21 = sliced93 <= 0
+						local flag22 = flag21 and slicedn42 >= sliced94 or not flag21 and slicedn42 <= sliced94
+						tbl30[2] = slicedn42
+
+						if flag22 then
+							slicedn34 = 63
+							slicedn35 = slicedn42
+						else
+							slicedn34 = 53  -- LEAKED BY SLICED | discord.gg/pubmethod
+						end
+					end
+
+					continue
+				end
+
+				if slicedn34 <= 29 then
+					if slicedn34 <= 28 then
+						n = (n + 1) % 256
+						slicedn33 = (slicedn33 + tbl29[n]) % 256
+						local sliced93 = tbl29[n]
+						tbl29[n] = tbl29[slicedn33]  -- LEAKED BY SLICED | discord.gg/pubmethod
+						tbl29[slicedn33] = sliced93
+						local sliced94 = byte(v, slicedn35)
+						slicedn36 = tbl29[(tbl29[n] + tbl29[slicedn33]) % 256]
+						slicedn37 = sliced94 % 2
+						slicedn38 = slicedn36 % 2
+
+						if slicedn37 ~= slicedn38 then
+							slicedn34 = 44
+							slicedn35 = sliced94
+						else
+							slicedn34 = 38  -- LEAKED BY SLICED | discord.gg/pubmethod
+							slicedn39 = 0
+							slicedn35 = sliced94
+						end
+
+						continue
+					end
+
+					return nil
+				end
+
+				if slicedn34 <= 30 then
+					slicedn39 += slicedn37
+					slicedn34 = 39  -- LEAKED BY SLICED | discord.gg/pubmethod
+				else
+					slicedn36 = { byte(n, 1, 64) }
+					slicedn34 = 24
+				end
+			else
+				if slicedn34 <= 47 then
+					if slicedn34 <= 39 then
+						if slicedn34 <= 35 then
+							if slicedn34 <= 33 then
+								if slicedn34 <= 32 then  -- LEAKED BY SLICED | discord.gg/pubmethod
+									slicedn39 += slicedn37
+									slicedn34 = 58
+								else
+									slicedn35 = (slicedn35 - slicedn38) / 2
+									slicedn36 = (slicedn36 - slicedn40) / 2
+									slicedn38 = slicedn35 % 2
+									slicedn40 = slicedn36 % 2
+
+									if slicedn38 ~= slicedn40 then
+										slicedn34 = 30
+										slicedn37 = 8  -- LEAKED BY SLICED | discord.gg/pubmethod
+									else
+										slicedn34 = 39
+									end
+								end
+
+								continue
+							end
+
+							if slicedn34 <= 34 then
+								return
+							end
+							tbl30 = tbl30[4]  -- LEAKED BY SLICED | discord.gg/pubmethod
+							slicedn34 = 19
+							continue
+						end
+
+						if slicedn34 <= 37 then
+							if slicedn34 <= 36 then
+								slicedn34 = not slicedn38 and 61 or 9
+							else
+								tbl30 = tbl30[5]
+								slicedn34 = 59
+							end  -- LEAKED BY SLICED | discord.gg/pubmethod
+						elseif slicedn34 <= 38 then
+							slicedn35 = (slicedn35 - slicedn37) / 2
+							slicedn36 = (slicedn36 - slicedn38) / 2
+							slicedn38 = slicedn35 % 2
+							slicedn40 = slicedn36 % 2
+
+							if slicedn38 ~= slicedn40 then
+								slicedn34 = 49
+								slicedn37 = 2
+							else
+								slicedn34 = 14  -- LEAKED BY SLICED | discord.gg/pubmethod
+							end
+						else
+							slicedn35 = (slicedn35 - slicedn38) / 2
+							slicedn36 = (slicedn36 - slicedn40) / 2
+							slicedn38 = slicedn35 % 2
+							slicedn40 = slicedn36 % 2
+
+							if slicedn38 ~= slicedn40 then
+								slicedn34 = 48
+								slicedn37 = 16
+							else  -- LEAKED BY SLICED | discord.gg/pubmethod
+								slicedn34 = 22
+							end
+						end
+
+						continue
+					end
+
+					if slicedn34 <= 43 then
+						if slicedn34 <= 41 then
+							if slicedn34 <= 40 then
+								str11 -= 65536
+								slicedn34 = 47  -- LEAKED BY SLICED | discord.gg/pubmethod
+							else
+								n[slicedn35] = slicedn37
+								n[69] = 14
+								n[55] = 7
+								n[53] = 5
+								n[57] = 9
+								n[99] = 12
+								n[54] = 6
+								slicedn34 = 27
+								tbl30 = { tbl30, -1, 31, 1, nil }  -- LEAKED BY SLICED | discord.gg/pubmethod
+							end
+						elseif slicedn34 <= 42 then
+							slicedn36 = {}
+
+							slicedn39 = {
+								"a",
+								"6",
+								"b",
+								"3",
+								"5",
+								"e",  -- LEAKED BY SLICED | discord.gg/pubmethod
+								"2",
+								"0",
+								"d",
+								"1",
+								"7",
+								"f",
+								"4",
+								"8",
+								"c",
+								"9",  -- LEAKED BY SLICED | discord.gg/pubmethod
+							}
+
+							slicedn34 = 24
+							slicedn35 = 3846715392
+							slicedn37 = -2141334987
+							slicedn38 = -1976388651
+							slicedn40 = 1
+							tbl30 = { 1, tbl30, 128, nil, 0 }
+						else
+							slicedn39 += slicedn37
+							slicedn34 = 33  -- LEAKED BY SLICED | discord.gg/pubmethod
+						end
+					elseif slicedn34 <= 45 then
+						if slicedn34 <= 44 then
+							slicedn34 = 38
+							slicedn39 = 1
+						else
+							slicedn34 = 10
+							tbl30 = { tbl30, 1, 32, nil, 0 }
+						end
+					elseif slicedn34 <= 46 then  -- LEAKED BY SLICED | discord.gg/pubmethod
+						tbl28[n] = char2(n)
+						tbl29[n] = n
+						n = (slicedn33 * n + slicedn36) % 256
+						slicedn34 = 52
+					else
+						n = (n - str11) / 65536
+						local slicedn42 = (slicedn33 + str11) % slicedn37
+						local slicedn43 = slicedn42 % slicedn38
+						slicedn33 = ((((slicedn42 - slicedn43) / slicedn38 * slicedn40 + slicedn43 * slicedn41) % slicedn38 * slicedn38 + slicedn43 * slicedn40) % slicedn37 + slicedn36) % slicedn37
+						slicedn34 = 25  -- LEAKED BY SLICED | discord.gg/pubmethod
+					end
+
+					continue
+				end
+
+				if slicedn34 <= 55 then
+					if slicedn34 <= 51 then
+						if slicedn34 <= 49 then
+							if slicedn34 <= 48 then
+								slicedn39 += slicedn37
+								slicedn34 = 22
+							else  -- LEAKED BY SLICED | discord.gg/pubmethod
+								slicedn39 += slicedn37
+								slicedn34 = 14
+							end
+						elseif slicedn34 <= 50 then
+							str11 = n % 65536
+							slicedn34 = str11 < 0 and 23 or 51
+						else
+							slicedn34 = str11 >= 65536 and 40 or 47
+						end
+					elseif slicedn34 <= 53 then  -- LEAKED BY SLICED | discord.gg/pubmethod
+						if slicedn34 <= 52 then
+							local sliced93 = tbl30[1]
+							local sliced94 = tbl30[4]
+							local slicedn42 = tbl30[2] + sliced93
+							local flag21 = sliced93 <= 0
+							local flag22 = not flag21
+							local flag23 = slicedn42 >= sliced94
+							local flag24 = slicedn42 <= sliced94
+							flag23 = flag21 and flag23
+							flag23 = flag23 or flag22 and flag24  -- LEAKED BY SLICED | discord.gg/pubmethod
+							tbl30[2] = slicedn42
+
+							if flag23 then
+								slicedn34 = 46
+								slicedn37 = slicedn42
+							else
+								slicedn34 = 37
+							end
+						else
+							tbl30 = tbl30[1]
+							slicedn34 = 26  -- LEAKED BY SLICED | discord.gg/pubmethod
+							slicedn35 = slicedn33
+						end
+					elseif slicedn34 <= 54 then
+						slicedn39 += slicedn37
+						slicedn34 = 7
+					else
+						n[slicedn35] = slicedn37
+						n[50] = 2
+						n[102] = 15
+						n[98] = 11  -- LEAKED BY SLICED | discord.gg/pubmethod
+						n[68] = 13
+						n[101] = 14
+						n[70] = 15
+						n[65] = 10
+						slicedn34 = 41
+						slicedn35 = 97
+						slicedn37 = 10
+					end
+
+					continue
+				end  -- LEAKED BY SLICED | discord.gg/pubmethod
+
+				if slicedn34 <= 59 then
+					if slicedn34 <= 57 then
+						if slicedn34 <= 56 then
+							local sliced93 = tbl30[3]
+							local sliced94 = tbl30[1]
+							local slicedn42 = tbl30[5] + sliced93
+							local flag21 = sliced93 <= 0
+							local flag22 = flag21 and slicedn42 >= sliced94 or not flag21 and slicedn42 <= sliced94
+							tbl30[5] = slicedn42
+
+							if flag22 then  -- LEAKED BY SLICED | discord.gg/pubmethod
+								slicedn34 = 12
+								slicedn33 = slicedn42
+							else
+								slicedn34 = 20
+							end
+						else
+							slicedn34 = slicedn33 == 0 and 3 or 26
+						end
+					elseif slicedn34 <= 58 then
+						slicedn35 = (slicedn35 - slicedn38) / 2  -- LEAKED BY SLICED | discord.gg/pubmethod
+						slicedn36 = (slicedn36 - slicedn40) / 2
+						slicedn38 = slicedn35 % 2
+						slicedn40 = slicedn36 % 2
+
+						if slicedn38 ~= slicedn40 then
+							slicedn34 = 13
+							slicedn37 = 64
+						else
+							slicedn34 = 18
+						end
+					else  -- LEAKED BY SLICED | discord.gg/pubmethod
+						slicedn34 = 56
+						n = 0
+						tbl30 = { 255, nil, 1, tbl30, -1 }
+					end
+
+					continue
+				end
+
+				if slicedn34 <= 61 then
+					if slicedn34 <= 60 then
+						tbl30 = tbl30[4]
+						slicedn34 = 45  -- LEAKED BY SLICED | discord.gg/pubmethod
+						continue
+					end
+
+					break
+				end
+
+				if slicedn34 <= 62 then
+					tbl30 = tbl30[2]
+					slicedn34 = 15
+				else
+					local slicedn42 = slicedn35 * 2 + 1
+					local sliced93 = slicedn36[slicedn42]  -- LEAKED BY SLICED | discord.gg/pubmethod
+					local sliced94 = slicedn36[slicedn42 + 1]
+
+					if not sliced93 then
+						slicedn34 = 29
+					else
+						slicedn34 = 36
+						slicedn37 = sliced93
+						slicedn38 = sliced94
+					end
+				end
+			end  -- LEAKED BY SLICED | discord.gg/pubmethod
+		end
+
+		return nil
+	end
+
+end
+
+local str11, slicedfn47, tbl28, tbl29, slicedfn48, request_
+
+do
+	do
+		str11 = "f2284f4121d8470513b611058e3a8ca5"
+
+		do
+			local function slicedfn49(arg, arg2, arg3, arg4, arg5)  -- LEAKED BY SLICED | discord.gg/pubmethod
+				local tbl30 = {}
+				local tbl31 = {}
+				local n = arg
+				local slicedn33 = arg2
+				local v = arg3
+				local sliced91 = arg4
+				local sliced92 = arg5
+				local slicedn34 = 16
+				local tbl32 = nil
+				local char2 = nil  -- LEAKED BY SLICED | discord.gg/pubmethod
+				local byte = nil
+				local slicedn35 = nil
+				local slicedn36 = nil
+				local slicedn37 = nil
+				local slicedn38 = nil
+				local slicedn39 = nil
+				local slicedn40 = nil
+				local slicedn41 = nil
+				local str12 = nil
+
+				while true do  -- LEAKED BY SLICED | discord.gg/pubmethod
+					if slicedn34 <= 31 then
+						if slicedn34 <= 15 then
+							if slicedn34 <= 7 then
+								if slicedn34 <= 3 then
+									if slicedn34 <= 1 then
+										if slicedn34 <= 0 then
+											local tbl33 = {}
+
+											if slicedn33 == 1 then
+												slicedn34 = 42
+												slicedn33 = tbl33  -- LEAKED BY SLICED | discord.gg/pubmethod
+											else
+												slicedn34 = 57
+												slicedn35 = tbl33
+											end
+										else
+											local sliced93 = tbl32[1]
+											local sliced94 = tbl32[4]
+											local slicedn42 = tbl32[2] + sliced93
+											local flag21 = sliced93 <= 0
+											local flag22 = flag21 and slicedn42 >= sliced94 or not flag21 and slicedn42 <= sliced94  -- LEAKED BY SLICED | discord.gg/pubmethod
+											tbl32[2] = slicedn42
+
+											if flag22 then
+												slicedn34 = 8
+											else
+												slicedn34 = 5
+											end
+										end
+									elseif slicedn34 <= 2 then
+										tbl32 = tbl32[1]
+										slicedn34 = 26  -- LEAKED BY SLICED | discord.gg/pubmethod
+									else
+										slicedn34 = 25
+										slicedn33 = 3661753104396200
+										slicedn36 = 927496312415783
+										slicedn37 = 4503599627370496
+										slicedn38 = 67108864
+										slicedn39 = 17592186044416
+										slicedn40 = 2679385
+										slicedn41 = 22847685
+										tbl32 = { 0, nil, 1, tbl32, 4 }  -- LEAKED BY SLICED | discord.gg/pubmethod
+									end
+								elseif sl
